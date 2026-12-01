@@ -6,7 +6,7 @@ Newest first.
 
 Prompt (author): "ok go ahead", after reviewing the stage 0 results.
 
-Done: protocol set to version 1.0 and tagged `protocol-v1.0` (C-012); codebook regenerated; Q-04 and Q-07 partly answered; Q-08 opened on ministry names that may be outdated. Stage 1 starts with Barbados (resource and energy group order), using `protocol/prompts/stage1_discover.md`.
+Done: protocol set to version 1.0 and tagged `protocol-v1.0` (C-012); codebook regenerated; Q-04 and Q-07 partly answered; Q-08 opened on ministry names that may be outdated. The workspace could not push the tag (the GitHub proxy refuses tag pushes and ref creation), so the freeze is the commit 4b59449 (4b594496b8f9282b2182039032a297597c8881af); the author is asked to create the tag on that commit (Q-09). Stage 1 starts with Barbados (resource and energy group order), using `protocol/prompts/stage1_discover.md`.
 
 ---
 
