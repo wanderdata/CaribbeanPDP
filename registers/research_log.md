@@ -15,6 +15,8 @@ Findings: ministry names in Barbados changed during 2025-2026 (the gazette of 2 
 
 Open: BRB-R14 resolution rests on memory (no local government); BRB-R05c rests on a press source.
 
+Guyana (same session): 14 roles resolved to 20 entity lines. No national STI agency found (the public research institute IAST and an Industry and Innovation Unit in the Office of the Prime Minister are recorded); the Guyana Development Bank was created by an act of 2026. Donor leads for stage 1: IDB (national quality infrastructure and export promotion project with GO-Invest and GNBS; micro-enterprise accelerator with SBB), UNDP (In Motion pilot with MTIC), Compete Caribbean (grant to GTA and the tourism association), Norway (micro and small enterprise project executed by SBB), World Bank (Caribbean Efficient and Green Buildings project, GEA), IICA, EMBRAPA and Brazil (agricultural STI hub, 2026). Entities resting on secondary sources: GUY-R04b, GUY-R08b.
+
 ---
 
 ## 2026-12-01 — Session 1: protocol draft
