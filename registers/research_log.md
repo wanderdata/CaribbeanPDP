@@ -24,6 +24,8 @@ Saint Vincent and the Grenadines (stage 1): 17 entities searched (VCT-R08b, the 
 
 Antigua and Barbuda (stage 1): 15 entities searched, 11 records (ATG-0001 to ATG-0011). The Prime Minister's Entrepreneurial Development Programme is the main domestic lender (EC$10 million allocated for 2025, loans at 1-3%); the Department of Environment's SIRF Fund lends to small businesses for adaptation and renewable energy with Green Climate Fund resources and publishes financial statements and GCF performance reports. CDB's EU-funded EPA and CSME Standby Facility finances two technical projects (MSME export capacity, TVET certification). Most sources are press; confidence is B or C for nine records. Seed ET-001 confirmed. Failed or left open: no ABDB programme from 2021 found; budget measures for 2026 not read.
 
+Dominica (stage 1): 16 entities searched, 11 records (DMA-0001 to DMA-0011). Domestic instruments dominate: the SBSU grant programme, a EC$27.8 million government credit line through the AID Bank (after EC$6 million in 2021), the DYBT facility, fiscal incentives through Invest Dominica, the 2026 land lease facility (EC$1 per acre) and the Bureau of Standards' certification schemes. External finance is technical: Italy through UNDP for climate-smart agro-processing (US$0.72 million) and Compete Caribbean for cluster development with DEXIA (closed 2024). Cluster seed CL-002 (cocoa) confirmed and seed ET-022 absorbed; ET-023, ET-024 and CL-003 not confirmed. Regional programmes active in Dominica (Caribbean Export finance readiness, CDB digital transformation, UNDP SCR-K grants) are left for REG and DON.
+
 ---
 
 ## 2026-12-01 — Session 2: donor programmes in scope; stage 0 for Barbados
