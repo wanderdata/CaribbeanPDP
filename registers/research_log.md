@@ -8,6 +8,8 @@ Prompt (author): "ok go ahead", after reviewing the stage 0 results.
 
 Done: protocol set to version 1.0 and tagged `protocol-v1.0` (C-012); codebook regenerated; Q-04 and Q-07 partly answered; Q-08 opened on ministry names that may be outdated. The workspace could not push the tag (the GitHub proxy refuses tag pushes and ref creation), so the freeze is the commit 4b59449 (4b594496b8f9282b2182039032a297597c8881af); the author is asked to create the tag on that commit (Q-09). Stage 1 starts with Barbados (resource and energy group order), using `protocol/prompts/stage1_discover.md`.
 
+Barbados (stage 1): 19 entities searched, 23 records (BRB-0001 to BRB-0023). By main funder: 18 domestic public, 3 development bank (IDB: Energy Smart Fund II, Enhanced Credit Guarantee Fund with the 2025 Global Credit Program, National Tourism Program), 2 not found. The three IDB-financed records carry the largest published amounts (US$13 million, US$50 million, US$20 million); domestic programmes mostly have no published budget, except Trust Loans (BBD 28.2 million over seven years). Seeds ET-009, ET-010 and ET-011 confirmed from press sources only (confidence C). Coding conventions recorded as C-013; destination marketing raised as Q-10. Failed or left open: ministry of agriculture has no programme pages; Central Bank credit schemes known from a 2009 release had no evidence of activity from 2021; manufacturing and ICT incentives listed by Invest Barbados have no stated legal basis; other incentive acts listed by PwC not yet checked against official text.
+
 ---
 
 ## 2026-12-01 — Session 2: donor programmes in scope; stage 0 for Barbados
