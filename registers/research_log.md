@@ -53,6 +53,10 @@ Cuba (same session, Spanish sources): 14 roles resolved to 16 entity lines, one 
 
 This completes the 16 countries (stage 0 national units). Remaining: REG-01..12, DON-01..20.
 
+Regional bodies and donors (same session): all 12 regional and 20 donor units resolved, each with the database or pages stage 1 will search. Two status changes bear on the analysis: USAID ceased operations on 1 July 2025 and its remaining programmes passed to the State Department (the Haiti mission closed; the Inter-American Foundation was dismantled), so US-funded initiatives must be coded with their termination status where relevant; and Cuba's government reorganisation (above). Compete Caribbean continues as Compete Caribbean+ (IDB trust fund, Canada CAD 5 million 2024-2029) with cluster and public-sector calls in 2026. TaiwanICDF is active only in the five states that recognise Taiwan; China's assistance is mostly infrastructure. KfW presence and FAO productive programmes were not confirmed from sources opened.
+
+Stage 0 complete: 256 units, 320 entity lines. Next: author's review of the entity list, then freeze protocol v1.0.
+
 ---
 
 ## 2026-12-01 — Session 1: protocol draft
