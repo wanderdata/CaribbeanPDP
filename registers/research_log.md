@@ -38,6 +38,8 @@ Dominican Republic (27 records, 16 log lines). The Dominican Republic has the br
 
 Haiti (7 records, 12 log lines). Documentation is thin: most sources are HaitiLibre reports of ministry calls, and four records are coded C. Domestic instruments are the MCI's PAPEJ youth loans and PAEF women's entrepreneurship project (funders unnamed), the BRH's Booster PME III, the June 2025 investment-code incentives, and an MEF-funded business support centre in the north implemented by the ILO (US$1.5 million). Donor finance appears in agriculture (World Bank TPR II, US$50 million IDA grant; IFAD's PITAG, closed in 2026). The World Bank/FDI MSME finance project, the Desjardins-GAC MSME revival project and FAO-executed projects are left for DON. Several seeds (AIESU, PLANAPE, PSME, RSCCH, Zouti pou Demen, bottled-water certification) could not be confirmed with sources from 2021 onward.
 
+Cuba (5 records, 17 log lines). Very few programmes for firms are run by Cuban institutions and documented in accessible sources: the BPA's Crece microcredit (piloted in Bayamo from January 2025 and since extended), the Financiera de Microcréditos (2021), the Mariel zone regime, PRODECAFE (IFAD, executed by the agriculture ministry) and the urban agriculture programme; all are coded C on press sources. Most support to the new private and state economic actors is designed and executed by donors (EU/UNDP NAE grants, UNDP Mi Emprendimiento, JICA, Mexico's Sembrando Vida) and is left for DON. This is a case where the share of donor execution cannot be read from the country records alone.
+
 ---
 
 ## 2026-12-01 — Session 2: donor programmes in scope; stage 0 for Barbados
