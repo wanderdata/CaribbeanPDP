@@ -2,6 +2,16 @@
 
 Newest first.
 
+## 2026-12-01 — Session 4: summary tables for the report
+
+Prompt (author): which analyses of the inventory to use in the report, and then place them in section 5 of the draft (devtheory session 33).
+
+Done: `scripts/summarise.py` writes the tables behind graphs 9-12 and table 4 of the report to `data/summary/` (fields by instrument, funder by field and instrument, funder by country, donor-financed initiatives by level, target sector by production type, information available, totals); `--check` added to CI (C-016). The tables are copied to `wanderdata/devtheory` (`empirics/code/carib_pdp/inputs/dril/`).
+
+Key results: 314 initiatives; main funder domestic 195, development bank or donor 76, regional body 13, private 1, not found 29; donor share 26.7 percent of initiatives with known funder (31.2 with regional bodies). Tax incentives (49) and investment initiatives (40) are all domestically financed. Budget found for 77 of 258 initiatives with a budget line; evaluation or monitoring report for 2.
+
+What failed: the per-country donor shares first given to the author used all records as denominator; corrected to the known-funder definition (C-016).
+
 ## 2026-12-01 — Session 3: protocol frozen; stage 1 begins
 
 Prompt (author): "ok go ahead", after reviewing the stage 0 results.

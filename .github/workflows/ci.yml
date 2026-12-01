@@ -17,6 +17,8 @@ jobs:
         run: python scripts/render_codebook.py --check
       - name: Validate data
         run: python scripts/validate.py
+      - name: Summary tables are current
+        run: python scripts/summarise.py --check
       - name: Records are append-only
         if: github.event_name == 'push' && github.event.before != '0000000000000000000000000000000000000000'
         run: python scripts/validate.py --base ${{ github.event.before }}
