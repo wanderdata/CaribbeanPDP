@@ -45,6 +45,14 @@ Belize (same session): 14 roles resolved to 17 entity lines, four `same_as`, R14
 
 This completes the mixed group.
 
+Dominican Republic (same session, Spanish sources): 14 roles resolved to 17 entity lines, two `same_as`, R14 `none`. Many official sources (memorias institucionales 2025, presidencia.gob.do). Promipyme is both MSME agency and public microlender; Proindustria supports manufacturing; the free zone council (CNZFE) administers the main incentive regime. Donor leads: IDB and JICA (Energy Efficiency Programme, loans 4962/OC-DR and DO-P5), UNDP (ICT FDI attraction plan 2026-2036), Balearic government (tourism training with INFOTEP).
+
+Haiti (same session, French and English sources): 14 roles resolved to 16 entity lines, R08, R09, R12 and R14 `none`. Most sources are press reports (HaitiLibre) and donor documents; official government sites were not reached. The investment agency (CFI) leads an IDB-supported single investment window; the Fonds de Développement Industriel will manage a World Bank-financed MSME credit line and partial guarantee with Desjardins support; the central bank runs Booster PME III; a business support centre in the north is being set up with the ILO. Donor leads: World Bank, IDB, IFAD, ILO, France, Desjardins. Several `none` results reflect the sources available rather than a confirmed absence.
+
+Cuba (same session, Spanish sources): 14 roles resolved to 16 entity lines, one `same_as`. On 30 July 2026 the National Assembly approved a reorganisation of the central administration into 20 ministries plus the central bank (press; Gaceta not opened), merging MEP and finance, MINCEX and domestic trade, CITMA's science functions into higher education, and agriculture with food industry, and abolishing the 'instituto' category. Entities are named under the new structure with predecessors in the notes; implementation is gradual. Donor leads: EU with UNDP and French cooperation (NAE project, calls for MSMEs, cooperatives and local development projects in agri-food, renewable energy, ICT and creative industries, 2025-2026), JICA (MSME advisory project, completed April 2026), UNDP (Crece microcredit), AECID and others (energy efficiency joint programme).
+
+This completes the 16 countries (stage 0 national units). Remaining: REG-01..12, DON-01..20.
+
 ---
 
 ## 2026-12-01 — Session 1: protocol draft
