@@ -1,0 +1,271 @@
+# Codebook for the mapping of productive development policy (PDP) initiatives in the Caribbean.
+# Machine-readable source of truth: scripts/validate.py checks records against it and
+# scripts/render_codebook.py writes protocol/codebook.md from it. Edit this file, never the .md.
+
+protocol_version: "0.1-draft"
+status: draft            # draft -> frozen (git tag protocol-v1.0) before stage 1 runs; changes after that need an amendment
+
+sentinels:
+  NF: "Not found: searched for and not found in the sources allowed by the evidence rules."
+  NA: "Not applicable: the field does not apply to this initiative (for example a budget for a regulation)."
+
+unit_of_observation: >
+  An initiative: a programme, instrument, fund, tax incentive regime or coordination initiative that a public body
+  or a regional body runs or finances, that is aimed at firms or other producers (including farmers and fishers,
+  cooperatives and self-employed producers), and that was active at some point between 1 January 2021 and the
+  date of the search. A programme with distinct components counts once unless the components have their own name,
+  budget line and lead institution.
+
+inclusion:
+  - Run or financed by a national or subnational public body of one of the 16 countries, or by a regional body.
+  - Aimed at firms or producers, or at the conditions in which they operate, in one of the fields of action below.
+  - Active at some point in 2021 to the search date (started earlier and still running counts).
+  - Programmes financed by development banks or donors count when a national or regional body executes them.
+exclusion:
+  - Macroeconomic, monetary or exchange-rate policy, and general taxation that does not target productive activity.
+  - General education, health and social transfer programmes.
+  - One-off events (a single fair, conference or award ceremony) not part of a programme.
+  - Strategies, plans and policies that have no instrument of their own; record their instruments instead.
+  - Initiatives run only by private firms, chambers or NGOs without public or regional financing.
+
+fields:
+  # ---- administrative fields --------------------------------------------------------------
+  record_id:
+    type: string
+    required: true
+    rule: "Country code, a hyphen and a 4-digit sequence (for example JAM-0007; REG-0001 for regional bodies). Never reused."
+  record_version:
+    type: integer
+    required: true
+    rule: "1 for a new record. A correction adds a new line with the same record_id and version + 1 (append-only)."
+  entity_id:
+    type: string
+    required: true
+    rule: "The unit searched when the initiative was found, from data/entities/resolved_entities.csv."
+  protocol_version:
+    type: string
+    required: true
+  coded_by:
+    type: string
+    required: true
+    rule: "Agent and model, or the name of the human coder."
+  coded_on:
+    type: date
+    required: true
+  change_reason:
+    type: string
+    required: false
+    rule: "Required when record_version > 1: what changed and why."
+
+  # ---- substantive fields -------------------------------------------------------------------
+  country:
+    type: category
+    required: true
+    values_from: protocol/units/countries.csv:iso3
+    question: "Which country's government runs or finances the initiative? REG for regional bodies."
+  initiative_name:
+    type: string
+    required: true
+    question: "Official name of the initiative, in the language of the source."
+    rule: "Use the name the lead institution uses. Put acronyms and translations in notes."
+  lead_institution:
+    type: string
+    required: true
+    question: "Which entity runs (executes) the initiative?"
+    rule: "Name the executing entity, not the parent ministry, when they differ; record the parent in notes."
+  field_of_action:
+    type: category
+    required: true
+    question: "Which field of action of the framework is the initiative's main purpose?"
+    rule: >
+      One value only, the main purpose as described by the lead institution. A secondary field goes in notes.
+      Use the two base categories only when the initiative's purpose is articulation or governance itself.
+    values:
+      sti: "Science, technology and innovation"
+      tech_extension: "Technology extension services"
+      digital: "Digital transformation"
+      entrepreneurship: "Entrepreneurship"
+      human_capital: "Closure of gaps in human capital"
+      finance: "Business cycle financing"
+      investment_fdi: "Investment, including foreign direct investment"
+      infrastructure_public_goods: "Specific infrastructure and other public goods"
+      regulatory: "Specific regulatory agenda"
+      internationalization: "Internationalization"
+      territorial_clusters: "Base of the framework: territorial articulation and clusters"
+      governance: "Base of the framework: governance for productive development"
+  instrument_type:
+    type: category
+    required: true
+    question: "What does the initiative deliver to its beneficiaries?"
+    rule: "Main instrument only; others in notes."
+    values:
+      grant_subsidy: "Grant, subsidy or matching grant"
+      credit_guarantee_equity: "Loan, credit line, guarantee or equity"
+      tax_incentive: "Tax incentive, exemption, holiday or special regime"
+      technical_assistance: "Technical assistance, extension, advisory services or training for firms"
+      facility_infrastructure: "Facility or infrastructure (park, laboratory, incubator space, testing service)"
+      information_promotion: "Information, promotion, trade missions or investment promotion"
+      regulation_standard: "Regulation, standard, certification or simplification of procedures"
+      coordination: "Coordination platform, cluster initiative or public-private council"
+  sector_target:
+    type: category
+    required: true
+    question: "Is the initiative open to all sectors, or targeted at one?"
+    rule: "Horizontal if open to all or most sectors. Otherwise the targeted sector; tourism is coded separately from trade, restaurants and hotels."
+    values:
+      horizontal: "Horizontal (all or most sectors)"
+      AGR: "Agriculture, forestry and fishing"
+      MIU: "Mining and utilities (including energy)"
+      MAN: "Manufacturing (including agro-processing)"
+      CON: "Construction"
+      TOUR: "Tourism (accommodation, attractions, tour services)"
+      TRH: "Trade, restaurants and hotels other than tourism"
+      TSC: "Transport, storage and communications (including ICT)"
+      OTH: "Other services (finance, business services, creative industries, other)"
+  level:
+    type: category
+    required: true
+    question: "At which level is the initiative designed and delivered?"
+    values:
+      regional: "Regional or subregional body"
+      national: "National government"
+      subnational: "Subnational government (for example the Tobago House of Assembly)"
+  main_funder:
+    type: category
+    required: true
+    question: "Who provides most of the initiative's funding?"
+    rule: "NF when the sources do not say. For tax incentives, domestic_public."
+    values:
+      domestic_public: "Domestic public budget"
+      regional_body: "Regional body (CDB, CARICOM, OECS, Caribbean Export)"
+      dfi_donor: "Multilateral or bilateral development bank or donor (IDB, World Bank, EU, others)"
+      private: "Private"
+    sentinels: [NF]
+  start_year:
+    type: integer
+    required: true
+    range: [1950, 2026]
+    sentinels: [NF]
+  status:
+    type: category
+    required: true
+    question: "Was the initiative running at the date of the search?"
+    values:
+      active: "Running at the date of the search"
+      closed: "Ended in 2021 or later"
+      unknown: "Active in 2021 or later, current status not established"
+  budget_amount:
+    type: number
+    required: true
+    question: "Annual budget of the initiative (most recent year available)."
+    rule: >
+      Annual amount allocated or executed, in local currency, as published. If only a multi-year total is
+      published, record it and set budget_basis to multi_year_total. Never compute or estimate an amount.
+    sentinels: [NF, NA]
+  budget_currency:
+    type: string
+    required: true
+    rule: "ISO 4217 code (JMD, TTD, USD, XCD, ...). NF or NA when budget_amount is NF or NA."
+    sentinels: [NF, NA]
+  budget_year:
+    type: integer
+    required: true
+    range: [2015, 2027]
+    sentinels: [NF, NA]
+  budget_basis:
+    type: category
+    required: true
+    values:
+      allocated: "Allocated or approved (budget estimates)"
+      executed: "Executed or actual"
+      multi_year_total: "Multi-year programme total"
+    sentinels: [NF, NA]
+  budget_source:
+    type: url
+    required: true
+    rule: "Source of the budget figure; NF or NA with the amount."
+    sentinels: [NF, NA]
+  evaluation:
+    type: category
+    required: true
+    question: "Has any evaluation of the initiative been published?"
+    values:
+      none_found: "No evaluation or monitoring report found"
+      monitoring: "Monitoring or activity report only (outputs, beneficiaries)"
+      evaluation_noncausal: "Evaluation without a causal estimate (process, satisfaction, before-after)"
+      impact_evaluation: "Impact evaluation with a comparison group or other causal design"
+  evaluation_source:
+    type: url
+    required: true
+    sentinels: [NA]
+    rule: "NA when evaluation is none_found."
+  source_url:
+    type: url
+    required: true
+    rule: "Main source establishing that the initiative exists and its characteristics."
+  source_type:
+    type: category
+    required: true
+    values:
+      official_national: "Official site or document of the lead institution or the government (laws, gazettes, budget estimates, annual reports)"
+      official_regional: "Official site or document of a regional body"
+      dfi_donor: "Document of a development bank or donor (project documents, completion reports)"
+      secondary: "Press, academic or other secondary source"
+  source_accessed:
+    type: date
+    required: true
+  confidence:
+    type: category
+    required: true
+    values:
+      A: "Existence and main fields confirmed by an official source (national or regional) dated 2021 or later"
+      B: "Confirmed by a development bank or donor document, or by an official source dated before 2021 with later evidence of activity"
+      C: "Secondary sources only; to be reviewed"
+  in_scope:
+    type: category
+    required: true
+    values:
+      "yes": "In scope"
+      "no": "Found out of scope at review; the record stays in the file and is excluded from analysis"
+  seed_match:
+    type: string
+    required: false
+    rule: "Identifier of the matching seed record (ET-nnn or CL-nnn), if the initiative was in a seed file."
+  notes:
+    type: string
+    required: false
+    rule: "Secondary field of action or instrument, parent institution, disagreements between sources, anything a reviewer needs."
+
+search_log_fields:
+  entity_id: {type: string, required: true}
+  searched_on: {type: date, required: true}
+  protocol_version: {type: string, required: true}
+  searched_by: {type: string, required: true}
+  queries: {type: string, required: true, rule: "All search queries, separated by ' | '."}
+  pages_consulted: {type: string, required: true, rule: "URLs opened, separated by ' | '."}
+  outcome:
+    type: category
+    required: true
+    values:
+      initiatives_found: "One or more initiatives recorded"
+      none_found: "Entity resolved, no qualifying initiative found"
+      site_unreachable: "Official site could not be reached; other sources searched"
+  n_records: {type: integer, required: true}
+  notes: {type: string, required: false}
+
+resolved_entity_fields:
+  entity_id: {type: string, required: true}
+  iso3: {type: string, required: true}
+  role_id: {type: string, required: true}
+  entity_name: {type: string, required: true, rule: "Current official name, or NA when no entity fills the role."}
+  entity_url: {type: string, required: true, sentinels: [NF, NA]}
+  resolution:
+    type: category
+    required: true
+    values:
+      resolved: "One entity fills the role"
+      same_as: "Same entity as another unit (give that entity_id in notes)"
+      none: "No entity fills this role in the country"
+  source_url: {type: string, required: true, sentinels: [NF]}
+  resolved_on: {type: date, required: true}
+  notes: {type: string, required: false}

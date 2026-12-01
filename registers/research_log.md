@@ -1,0 +1,21 @@
+# Research log
+
+Newest first.
+
+## 2026-12-01 — Session 1: protocol draft
+
+Prompt (author): after finding that the counts of cluster initiatives and STI instruments in the draft report could not be traced to their cited sources, run a pilot of the DRIL mapping proposed in section 5 of the report, covering every Caribbean country in the report's production-type groups; first set the minimum variables per initiative, then draft a codebook and all the elements needed to follow the DRIL method, in a new repository so that everything is traceable.
+
+Done:
+- Repository created (private, C-009). Protocol draft 0.1: purpose, scope, stages, evidence rules, search records, quality control, freezing and amendments (`protocol/PROTOCOL.md`).
+- Codebook (`protocol/codebook.yaml`, rendered to `codebook.md`): unit of observation, inclusion and exclusion rules, 12 substantive fields, administrative fields, search-log and entity fields, sentinels NF and NA (C-002 to C-005).
+- Units: 16 countries with production types, 14 institutional roles, 236 units to resolve (C-006).
+- Instructions for stage 0, stage 1 and review (`protocol/prompts/`).
+- Seeds: 93 Caribbean records from ECLAC's 2026 technology extension mapping, 14 from the cluster platform export of 1 December 2026, personal columns dropped (C-007).
+- Validator, codebook renderer, review sampler, tests on synthetic records, CI with an append-only check on records (C-008).
+
+Findings that bear on the report: the cluster platform export of 1 December 2026 lists 477 initiatives in 19 countries, 14 of them Caribbean (Dominican Republic 5, Grenada 3, Dominica 2, Cuba, Guyana, Suriname and Saint Vincent and the Grenadines 1 each); the draft report's counts (712 in 20 countries; Belize 3, The Bahamas 2, Jamaica 1) are not in it. The STI instrument counts by country in the draft are not in ECLAC (2025, chapter II); table II.12 there records policy objectives, not counts.
+
+What failed: the cluster export stores "NaN" in numeric cells, which openpyxl and pandas' calamine reader reject; the seed builder reads raw rows with python-calamine.
+
+Next: author's review of the protocol and codebook; stage 0 can run on the draft.

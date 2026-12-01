@@ -1,0 +1,5 @@
+# source files (internal or containing personal data) are never committed; see data/seed/README.md
+raw/
+*.xlsx
+__pycache__/
+.pytest_cache/

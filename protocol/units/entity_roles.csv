@@ -1,0 +1,15 @@
+role_id,role,scope_note
+R01,"Ministry responsible for industry, trade or commerce","Lead ministry for productive development policy; often runs MSME, export and industrial programmes"
+R02,Investment promotion agency,"Investment attraction, aftercare, investment incentives administered by the agency"
+R03,Export promotion agency,Export development and promotion; record as resolved to the same entity as R02 when one agency does both
+R04,MSME and entrepreneurship agency,"Business development services, incubation, start-up support"
+R05,"Public development bank, development finance institution or credit guarantee scheme","Credit lines, guarantees, equity and blended finance for firms"
+R06,Ministry or agency of agriculture and fisheries,"Including agricultural extension, research and development institutes and marketing boards"
+R07,Ministry or agency of tourism,"Including tourism development funds, product development and linkage programmes"
+R08,"Science, technology and innovation body","Council, commission, ministry or institute for STI, including public research institutes"
+R09,Digital transformation or ICT agency,Programmes for the digital adoption of firms and digital services exports
+R10,Fiscal incentives authority,"Ministry of finance, tax authority, investment incentives board or special economic zone authority administering tax incentive regimes"
+R11,Standards and quality infrastructure body,"National bureau of standards, metrology, accreditation and certification support"
+R12,"Energy ministry, agency or regulator",Programmes for energy efficiency or renewable energy in firms
+R13,Skills and technical and vocational training agency,Training programmes for workers of firms or tied to sectors
+R14,Subnational government,Only where subnational governments run productive programmes (for example the Tobago House of Assembly); otherwise resolved as not applicable
