@@ -31,6 +31,14 @@ Saint Vincent and the Grenadines (same session): 14 roles resolved to 18 entity 
 
 Antigua and Barbuda (same session): 14 roles resolved to 16 entity lines, three `same_as`, R14 `none`. The ministerial titles rest on the CIA list of leaders and press reports; no official allocation instrument after the April 2026 election was found, so the names are to be confirmed in stage 1. The Investment Authority covers investment promotion, facilitation and small enterprise development. Donor leads: IDB (RG-T4868 sustainable and inclusive financing, 2026), World Bank (OECS MSME Guarantee Facility), UN Women joint programme, CTCN/NREL (energy workforce), CAF (membership declared at SIDS4).
 
+Dominica (same session): 14 roles resolved to 18 entity lines, three `same_as`, R08 and R14 `none`. Ministry names from the official cabinet page. Export promotion resolves to DEXIA (Compete Caribbean counterpart); the Invest Dominica Authority recommends fiscal incentives to Cabinet. Donor leads: Compete Caribbean (RG-T3325 investment strategy; RG-T3519 cluster development with DEXIA), CDB (MSME agro-business support with the OECS Competitive Business Unit and DYBT), EIB (AID Bank credit line), OAS and Commonwealth Youth Programme (DYBT), Global Affairs Canada (TVET), UNCTAD (creative services training), CREAD (MSME training).
+
+Grenada (same session): 14 roles resolved to 17 entity lines, two `same_as`, R08 and R14 `none`. The cabinet page used is undated and a general election was held on 5 November 2026 (press), so ministry titles must be confirmed. GIDC covers investment promotion, incentives and, through its Business Development Centre, MSME support. Donor leads: CDB (CARTFund nutmeg pericarp project), World Bank (Caribbean Digital Transformation Project grants office; CRREIIF), Global Affairs Canada (hospitality apprenticeships with GNTA), UN Women (WMSME training, 2026), Catalyst+ with GIDC (project packaging).
+
+Saint Kitts and Nevis (same session): 14 roles resolved to 17 entity lines, two `same_as`, R08 `none`. R14 applies: the Nevis Island Administration runs its own investment agency (NIPA), small enterprise unit and small business lending. The federal portfolio list found dates from August 2022; titles to be confirmed. The CBI Unit runs a micro and small business grant (EC$10,000) financed from citizenship revenue. Donor leads: CDF (USD 3 million SME line to the Development Bank), EIB (credit line to the Development Bank), CDB (quality infrastructure for agro-processors; medium-term development strategy grant), IDB (RG-T4859 NCEMA), City of Hamburg (skills partnership, 2026). The IMF (2026) flags contingent liabilities from the Development Bank.
+
+This completes the tourism and services group (8 countries).
+
 ---
 
 ## 2026-12-01 — Session 1: protocol draft
