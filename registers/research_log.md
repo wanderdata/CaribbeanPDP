@@ -2,6 +2,21 @@
 
 Newest first.
 
+## 2026-12-01 — Session 2: donor programmes in scope; stage 0 for Barbados
+
+Prompt (author): include donor programmes, also as a main result of the analysis; get started.
+
+Done:
+- Protocol 0.2-draft (C-010): development bank and donor programmes in scope whether executed nationally, regionally or by the donor itself; level `external`, field `funder_name`, country REG for multi-country programmes; 20 donor units; stage instructions updated.
+- Stage 0 run for Barbados as a check of the instructions (C-011): 14 roles resolved to 20 entity lines (several lenders for R05, three tourism bodies for R07, two fiscal bodies for R10), two `same_as`, one `none`.
+- Validator caught an inconsistency in the codebook (entity_name had no NA sentinel); fixed.
+
+Findings: ministry names in Barbados changed during 2025-2026 (the gazette of 2 April 2026 is the most recent official assignment found); the Barbados Tourism Product Authority was dissolved in 2025; several productive programmes found while resolving entities are donor-financed (Energy Smart Fund: IDB loan and EU grant; Enhanced Credit Guarantee Fund: IDB; National Tourism Program: IDB; CDB support for SME equity listing), which bears on protocol question 5.
+
+Open: BRB-R14 resolution rests on memory (no local government); BRB-R05c rests on a press source.
+
+---
+
 ## 2026-12-01 — Session 1: protocol draft
 
 Prompt (author): after finding that the counts of cluster initiatives and STI instruments in the draft report could not be traced to their cited sources, run a pilot of the DRIL mapping proposed in section 5 of the report, covering every Caribbean country in the report's production-type groups; first set the minimum variables per initiative, then draft a codebook and all the elements needed to follow the DRIL method, in a new repository so that everything is traceable.

@@ -266,10 +266,10 @@ search_log_fields:
   notes: {type: string, required: false}
 
 resolved_entity_fields:
-  entity_id: {type: string, required: true}
+  entity_id: {type: string, required: true, rule: "Unit identifier; when several entities fill one role, add a letter (BRB-R05a, BRB-R05b, ...)."}
   iso3: {type: string, required: true}
   role_id: {type: string, required: true}
-  entity_name: {type: string, required: true, rule: "Current official name, or NA when no entity fills the role."}
+  entity_name: {type: string, required: true, sentinels: [NA], rule: "Current official name, or NA when no entity fills the role."}
   entity_url: {type: string, required: true, sentinels: [NF, NA]}
   resolution:
     type: category

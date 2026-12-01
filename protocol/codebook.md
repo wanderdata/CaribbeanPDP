@@ -304,6 +304,8 @@ Rule: URLs opened, separated by ' | '.
 
 ### `entity_id` (string, required)
 
+Rule: Unit identifier; when several entities fill one role, add a letter (BRB-R05a, BRB-R05b, ...).
+
 ### `iso3` (string, required)
 
 ### `role_id` (string, required)
@@ -311,6 +313,8 @@ Rule: URLs opened, separated by ' | '.
 ### `entity_name` (string, required)
 
 Rule: Current official name, or NA when no entity fills the role.
+
+Sentinels allowed: `NA`.
 
 ### `entity_url` (string, required)
 
