@@ -15,6 +15,7 @@ Identify the public entity that currently fills the role in the country, or conf
 3. If one entity fills two roles (for example investment and export promotion), resolve the first unit and mark the second `same_as`, giving the first `entity_id` in `notes`.
 4. If no entity fills the role, mark `none` and say in `notes` which ministry or office, if any, holds the function.
 5. Record the source that confirms the name.
+6. For development banks and donors (units DON-nn), confirm the institution's current name and record in `entity_url` the address of its project database or of its Caribbean country pages.
 
 ## Output
 

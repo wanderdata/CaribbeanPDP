@@ -19,6 +19,14 @@ Find every initiative that the entity runs or finances and that meets the inclus
 6. Code each initiative found using `protocol/codebook.yaml`. Follow each field's `question` and `rule`. Use `NF` for fields searched for and not found, and `NA` for fields that do not apply.
 7. Assign `confidence` (A, B or C) as defined in the codebook.
 
+## Development banks and donors (units DON-nn)
+
+Search donor units after all national and regional entities of the countries concerned. For each donor, search its project database and country pages for projects active from 2021 that target firms or producers in any of the 16 countries.
+
+- If a national or regional body executes the project, it should already be recorded under that body's entity, with the donor in `funder_name`. If it is not, record it under the executing body's `entity_id` and note in the search log that it was found through the donor.
+- If the donor runs the project directly, record it under the donor's `entity_id` with `level` = `external`.
+- Use `country` = REG for projects that cover more than one of the 16 countries, listing the countries in `notes`.
+
 ## Output
 
 1. One JSON object per initiative, appended as a line to `data/records/<ISO3>.jsonl`, with every field in the codebook. New records get `record_version` 1 and the next free `record_id` for the country.

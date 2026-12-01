@@ -12,17 +12,17 @@ ROOT = Path(__file__).resolve().parents[1]
 SCRIPT = ROOT / "scripts" / "validate.py"
 
 GOOD = {
-    "record_id": "JAM-0001", "record_version": 1, "entity_id": "JAM-R04", "protocol_version": "0.1-draft",
+    "record_id": "JAM-0001", "record_version": 1, "entity_id": "JAM-R04", "protocol_version": "0.2-draft",
     "coded_by": "test", "coded_on": "2026-12-01", "country": "JAM", "initiative_name": "Example Grant Programme",
     "lead_institution": "Example Agency", "field_of_action": "entrepreneurship", "instrument_type": "grant_subsidy",
-    "sector_target": "horizontal", "level": "national", "main_funder": "domestic_public", "start_year": 2019,
+    "sector_target": "horizontal", "level": "national", "main_funder": "domestic_public", "funder_name": "Government of Jamaica", "start_year": 2019,
     "status": "active", "budget_amount": 1000000, "budget_currency": "JMD", "budget_year": 2025,
     "budget_basis": "allocated", "budget_source": "https://example.gov.jm/estimates.pdf",
     "evaluation": "none_found", "evaluation_source": "NA", "source_url": "https://example.gov.jm/grant",
     "source_type": "official_national", "source_accessed": "2026-12-01", "confidence": "A", "in_scope": "yes",
 }
 LOG = ("entity_id,searched_on,protocol_version,searched_by,queries,pages_consulted,outcome,n_records,notes\n"
-       "JAM-R04,2026-12-01,0.1-draft,test,example query,https://example.gov.jm,initiatives_found,1,\n")
+       "JAM-R04,2026-12-01,0.2-draft,test,example query,https://example.gov.jm,initiatives_found,1,\n")
 
 
 def run(tmp, records, log=LOG):
@@ -89,5 +89,5 @@ def test_units_grid():
     import csv
     with open(ROOT / "protocol" / "units" / "entities_to_resolve.csv") as f:
         rows = list(csv.DictReader(f))
-    assert len(rows) == 16 * 14 + 12
+    assert len(rows) == 16 * 14 + 12 + 20
     assert len({r["entity_id"] for r in rows}) == len(rows)

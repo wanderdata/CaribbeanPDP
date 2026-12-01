@@ -1,6 +1,6 @@
 # Codebook
 
-Protocol version 0.1-draft (draft). Generated from `codebook.yaml` by `scripts/render_codebook.py`; do not edit by hand.
+Protocol version 0.2-draft (draft). Generated from `codebook.yaml` by `scripts/render_codebook.py`; do not edit by hand.
 
 ## Unit of observation
 
@@ -11,7 +11,7 @@ Included:
 - Run or financed by a national or subnational public body of one of the 16 countries, or by a regional body.
 - Aimed at firms or producers, or at the conditions in which they operate, in one of the fields of action below.
 - Active at some point in 2021 to the search date (started earlier and still running counts).
-- Programmes financed by development banks or donors count when a national or regional body executes them.
+- Programmes of development banks and donors count both when a national or regional body executes them and when the development bank or donor runs them directly (for example credit lines through local banks, technical assistance facilities, grant windows for firms), provided they target firms or producers in at least one of the 16 countries.
 
 Excluded:
 
@@ -19,7 +19,8 @@ Excluded:
 - General education, health and social transfer programmes.
 - One-off events (a single fair, conference or award ceremony) not part of a programme.
 - Strategies, plans and policies that have no instrument of their own; record their instruments instead.
-- Initiatives run only by private firms, chambers or NGOs without public or regional financing.
+- Initiatives run only by private firms, chambers or NGOs without public, regional, development bank or donor financing.
+- General budget support, disaster relief and humanitarian assistance, and development bank or donor projects in health, education or social protection without a component aimed at firms or producers.
 
 ## Sentinels
 
@@ -54,7 +55,9 @@ Rule: Required when record_version > 1: what changed and why.
 
 ### `country` (category, required)
 
-Question: Which country's government runs or finances the initiative? REG for regional bodies.
+Question: In which country are the initiative's beneficiaries? REG for regional bodies and for programmes covering more than one of the 16 countries.
+
+Rule: For a multi-country programme use REG and list the countries in notes.
 
 Values: from `protocol/units/countries.csv:iso3`.
 
@@ -135,6 +138,7 @@ Question: At which level is the initiative designed and delivered?
 | `regional` | Regional or subregional body |
 | `national` | National government |
 | `subnational` | Subnational government (for example the Tobago House of Assembly) |
+| `external` | Development bank or donor, without a national or regional executing body |
 
 ### `main_funder` (category, required)
 
@@ -148,6 +152,14 @@ Rule: NF when the sources do not say. For tax incentives, domestic_public.
 | `regional_body` | Regional body (CDB, CARICOM, OECS, Caribbean Export) |
 | `dfi_donor` | Multilateral or bilateral development bank or donor (IDB, World Bank, EU, others) |
 | `private` | Private |
+
+Sentinels allowed: `NF`.
+
+### `funder_name` (string, required)
+
+Question: Who is the main funder?
+
+Rule: Name of the institution, for example 'Inter-American Development Bank' or 'Government of Barbados'. NF when main_funder is NF.
 
 Sentinels allowed: `NF`.
 

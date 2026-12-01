@@ -1,16 +1,17 @@
 # Protocol: mapping productive development policy initiatives in the Caribbean
 
-Version 0.1 (draft, 1 December 2026). Not yet frozen. Stage 1 starts only after the protocol is frozen (section 9).
+Version 0.2 (draft, 1 December 2026). Not yet frozen. Stage 1 starts only after the protocol is frozen (section 9).
 
 ## 1. Purpose
 
-The mapping builds an inventory of the productive development policy (PDP) initiatives that public and regional bodies in the Caribbean run or finance. It serves the report *Productive Development Policy in the Caribbean* (section 5), where the mapping is proposed, and tests whether the method works in Caribbean conditions. The inventory is meant to answer five questions:
+The mapping builds an inventory of the productive development policy (PDP) initiatives that public and regional bodies in the Caribbean run or finance. It serves the report *Productive Development Policy in the Caribbean* (section 5), where the mapping is proposed, and tests whether the method works in Caribbean conditions. The inventory is meant to answer six questions:
 
 1. In which fields of action of the PDP framework are Caribbean initiatives concentrated, by country and production type?
 2. What share is designed and delivered at the regional level?
 3. What is the fiscal footprint of the initiatives whose budgets are published, relative to GDP and to interest payments on public debt?
 4. How many initiatives have been evaluated, and how many evaluations estimate a causal effect?
-5. How much of this can be established from published sources at all (rates of "not found" by country and field)?
+5. What part do development banks and donors play, as funders of national and regional programmes and as direct providers of support to firms, by country, field of action and funder? This is a main result of the mapping (C-010).
+6. How much of this can be established from published sources at all (rates of "not found" by country and field)?
 
 The mapping is descriptive. It records what is published, not what exists, and it does not assess whether initiatives work.
 
@@ -44,7 +45,7 @@ Unit of observation and inclusion and exclusion rules: see `protocol/codebook.ya
 
 ## 4. Units searched
 
-The search is organised by public entity, because initiatives are found through the institutions that run them. `protocol/units/entity_roles.csv` defines 14 institutional roles (for example R02, investment promotion agency; R10, fiscal incentives authority). `protocol/units/entities_to_resolve.csv` crosses the 16 countries with the 14 roles (224 units) and adds 12 regional bodies, for 236 units. Regional body names in that file are from memory and are verified in stage 0.
+The search is organised by public entity, because initiatives are found through the institutions that run them. `protocol/units/entity_roles.csv` defines 14 institutional roles (for example R02, investment promotion agency; R10, fiscal incentives authority). `protocol/units/entities_to_resolve.csv` crosses the 16 countries with the 14 roles (224 units), and adds 12 regional bodies and 20 development banks and donors (units `DON-nn`), for 256 units. Donors are searched once each, across all 16 countries, in their project databases and country pages; a programme they fund through a national body is recorded once, under the national entity, with the donor in `funder_name`. Regional body and donor names in that file are from memory and are verified in stage 0.
 
 ## 5. Stages
 
