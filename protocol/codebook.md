@@ -1,6 +1,6 @@
 # Codebook
 
-Protocol version 0.2-draft (draft). Generated from `codebook.yaml` by `scripts/render_codebook.py`; do not edit by hand.
+Protocol version 1.0 (frozen). Generated from `codebook.yaml` by `scripts/render_codebook.py`; do not edit by hand.
 
 ## Unit of observation
 

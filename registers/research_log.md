@@ -2,6 +2,14 @@
 
 Newest first.
 
+## 2026-12-01 — Session 3: protocol frozen; stage 1 begins
+
+Prompt (author): "ok go ahead", after reviewing the stage 0 results.
+
+Done: protocol set to version 1.0 and tagged `protocol-v1.0` (C-012); codebook regenerated; Q-04 and Q-07 partly answered; Q-08 opened on ministry names that may be outdated. Stage 1 starts with Barbados (resource and energy group order), using `protocol/prompts/stage1_discover.md`.
+
+---
+
 ## 2026-12-01 — Session 2: donor programmes in scope; stage 0 for Barbados
 
 Prompt (author): include donor programmes, also as a main result of the analysis; get started.

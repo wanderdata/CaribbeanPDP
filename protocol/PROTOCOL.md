@@ -1,6 +1,6 @@
 # Protocol: mapping productive development policy initiatives in the Caribbean
 
-Version 0.2 (draft, 1 December 2026). Not yet frozen. Stage 1 starts only after the protocol is frozen (section 9).
+Version 1.0 (frozen 1 December 2026, git tag `protocol-v1.0`). Changes from this point are amendments recorded in `registers/amendments.md` (section 9).
 
 ## 1. Purpose
 

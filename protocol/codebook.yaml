@@ -2,8 +2,8 @@
 # Machine-readable source of truth: scripts/validate.py checks records against it and
 # scripts/render_codebook.py writes protocol/codebook.md from it. Edit this file, never the .md.
 
-protocol_version: "0.2-draft"
-status: draft            # draft -> frozen (git tag protocol-v1.0) before stage 1 runs; changes after that need an amendment
+protocol_version: "1.0"
+status: frozen           # draft -> frozen (git tag protocol-v1.0) before stage 1 runs; changes after that need an amendment
 
 sentinels:
   NF: "Not found: searched for and not found in the sources allowed by the evidence rules."
