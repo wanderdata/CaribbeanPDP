@@ -39,6 +39,12 @@ Saint Kitts and Nevis (same session): 14 roles resolved to 17 entity lines, two 
 
 This completes the tourism and services group (8 countries).
 
+Jamaica (same session): 14 roles resolved to 17 entity lines, one `same_as`, R14 `none`. Ministry names from the OPM list effective 17 September 2025; science and technology and digital transformation sit with ministers without portfolio in the OPM. Hurricane Melissa (October 2025) prompted an MSME Restoration Grant Programme (MIIC, 2026). Donor leads: IDB and EU (DBJ BIGEE programme, USD 25 million loan and USD 8.2 million grant; MSME roadshow), UNIDO with Japan (agro-industrial technology transfer at the JBDC, 2026), OAS and EU (MSME support, 2026). The tourism linkages network (TEF) is under review after reports that it underperformed.
+
+Belize (same session): 14 roles resolved to 17 entity lines, four `same_as`, R14 `none`. Ministry names from the cabinet adjustments effective 17 November 2025. BELTRAIDE covers investment, export, SBDC and training departments. Donor leads: IDB and EU (Trade and Investment Facilitation Program BL-L1040, EU EUR 2 million; IDB Group country strategy 2026-2030; BL-T1131 green TVET), Millennium Challenge Corporation (MCA-Belize compact, TVET and an NTA), CDB through UKCIF (entrepreneurial development, 2025), World Bank (energy). Open: the fiscal incentives authority rests on a partner list only.
+
+This completes the mixed group.
+
 ---
 
 ## 2026-12-01 — Session 1: protocol draft
