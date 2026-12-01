@@ -40,6 +40,8 @@ Haiti (7 records, 12 log lines). Documentation is thin: most sources are HaitiLi
 
 Cuba (5 records, 17 log lines). Very few programmes for firms are run by Cuban institutions and documented in accessible sources: the BPA's Crece microcredit (piloted in Bayamo from January 2025 and since extended), the Financiera de Microcréditos (2021), the Mariel zone regime, PRODECAFE (IFAD, executed by the agriculture ministry) and the urban agriculture programme; all are coded C on press sources. Most support to the new private and state economic actors is designed and executed by donors (EU/UNDP NAE grants, UNDP Mi Emprendimiento, JICA, Mexico's Sembrando Vida) and is left for DON. This is a case where the share of donor execution cannot be read from the country records alone.
 
+Regional bodies (14 records, 12 log lines). The records are filed in REG.jsonl under the new convention C-015. Nine of the 14 regional programmes are financed by donors: the World Bank (the OECS matching grants under UBEC and the ECPCGC guarantees), the EU (RPSDP III, BRIDGE, the EU-CDB food security programme and CROSQ's TBT Phase III), Canada (GRIT and Compete Caribbean+) and New Zealand (CARICOM Boost). Four are financed by regional bodies themselves: CDB Propel (US$5 million from SDF 11, 2025-2028), the CDB creative industries fund, the CDB-funded CTO tourism skills project and the CDF's CRAF guarantees. One, CCREEE's project preparation facility, has no funder stated. CARDI and the CTU have no instrument for firms of their own. Regional bodies thus act mainly as executing agencies for donor money; this matters for question 5, since a count by executing entity would understate donor financing.
+
 ---
 
 ## 2026-12-01 — Session 2: donor programmes in scope; stage 0 for Barbados
