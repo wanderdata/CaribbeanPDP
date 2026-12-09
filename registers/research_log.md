@@ -10,7 +10,7 @@ Done: checked the full history for personal data, e-mail addresses, source sprea
 
 Also added country-level summary tables for the app (C-020).
 
-What failed: setting the visibility through the GitHub API was refused.
+What failed: setting the visibility through the GitHub API was refused. The author made the repository public the same day (11:28 Santiago time); checked that the repository and its raw files are reachable without authentication.
 
 ## 2026-12-09 — Session 5: development-bank pass
 
