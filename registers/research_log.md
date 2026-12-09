@@ -2,6 +2,14 @@
 
 Newest first.
 
+## 2026-12-09 — Session 6: publication of the repository
+
+Prompt (author): make the repository public; the app's initiative register waits for government review; budget analysis is preliminary.
+
+Done: checked the full history for personal data, e-mail addresses, source spreadsheets and unpublished material. The only unpublished material is the technology extension seed, which the author decided to release as it stands (C-019). Repository visibility set to public.
+
+What failed: nothing.
+
 ## 2026-12-09 — Session 5: development-bank pass
 
 Prompt (author): run the development-bank pass (Q-11), then update the report and propose an app.

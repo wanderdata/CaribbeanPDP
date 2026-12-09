@@ -2,7 +2,7 @@
 
 An inventory of the productive development policy (PDP) initiatives that public and regional bodies in 16 Caribbean countries run or finance, built with the Deep Research on a Loop (DRIL) method: one research instrument, applied by an AI agent to each unit in a fixed list, with every value sourced, every search recorded and every correction kept. It supports section 5 of the report *Productive Development Policy in the Caribbean* (Paul Wander, ECLAC), where the mapping is proposed; the report's figures and productivity analysis are in the repository `wanderdata/devtheory` (project `carib_pdp`).
 
-Status: protocol draft 0.2, not yet frozen. Stage 0 under way.
+Status (9 December 2026): stage 1 is complete for the 16 countries, the regional bodies and the development banks and donors, with 335 initiatives coded under protocol version 1.0 (the tag `protocol-v1.0` is pending, Q-09). The records have not yet been reviewed by the governments concerned and should be read as a first inventory, not a census. Budgets are recorded as published, in local currency, for about a third of initiatives; any analysis of them is preliminary. Summary tables are in `data/summary/`.
 
 ## Map
 
