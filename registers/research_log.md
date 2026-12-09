@@ -6,7 +6,7 @@ Newest first.
 
 Prompt (author): run the development-bank pass (Q-11), then update the report and propose an app.
 
-Done: searched IDB Invest, IFC and Proparco operations with private intermediaries in the 16 countries and regionally; opened each operation's page before coding (C-017). Appended 21 records (DOM 8, JAM 5, TTO 2, BHS, BLZ, GUY, HTI, SUR 1 each, REG 1) and six DON search-log lines; regenerated `data/summary/`.
+Done: searched IDB Invest, IFC and Proparco operations with private intermediaries in the 16 countries and regionally; opened each operation's page before coding (C-017). Appended 21 records (DOM 8, JAM 5, TTO 2, BHS, BLZ, GUY, HTI, SUR 1 each, REG 1) and six DON search-log lines; regenerated `data/summary/`. Added four summary tables so that every number quoted in section 5 is generated (C-018).
 
 Key results: 335 initiatives; main funder domestic 195, development bank or donor 97, regional body 13, private 1, not found 29. Donor share of initiatives with known funder 31.7 percent (26.7 before), 35.9 with regional bodies. The largest changes are in the Dominican Republic (37.5 percent, from 16.7 before the pass) and Jamaica (40.7). Almost all new operations target SMEs led or owned by women or green lending alongside SME lending, mostly with We-Fi incentives.
 

@@ -120,6 +120,30 @@ def tables():
                          "start_year_found", "start_year_found_pct", "evaluation_found", "confidence_A",
                          "confidence_A_pct", "confidence_C"], rows)
 
+    # all initiatives by executing level
+    c = Counter(r["level"] for r in R)
+    T["level"] = (["level", "records"], [[k, c[k]] for k in ("national", "subnational", "regional", "external")])
+
+    # fragmentation: initiatives of national and regional bodies (entity not a DON unit), distinct bodies
+    # running them, and bodies running exactly one
+    c = Counter(r["entity_id"] for r in R if not r["entity_id"].startswith("DON-"))
+    T["fragmentation"] = (["item", "value"], [["initiatives", sum(c.values())], ["bodies", len(c)],
+                                              ["bodies_with_one", sum(v == 1 for v in c.values())]])
+
+    # budget found by main funder (initiatives with a budget line)
+    rows = []
+    for fu, lab in FUNDER_GROUP.items():
+        rr = [r for r in R if r["main_funder"] == fu and r["budget_amount"] != "NA"]
+        rows.append([fu, lab, sum(r["budget_amount"] != "NF" for r in rr), len(rr)])
+    T["budget_by_funder"] = (["main_funder", "group", "budget_found", "budget_applicable"], rows)
+
+    # main funder by target sector
+    rows = []
+    for sct in SECTORS:
+        c = Counter(FUNDER_GROUP[r["main_funder"]] for r in R if r["sector_target"] == sct)
+        rows.append([sct] + [c[x] for x in FUNDER_ORDER] + [sum(c.values())])
+    T["funder_by_sector"] = (["sector"] + FUNDER_ORDER + ["total"], rows)
+
     # totals
     c = Counter(r["main_funder"] for r in R)
     known = len(R) - c["NF"]
