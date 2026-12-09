@@ -8,7 +8,7 @@ Prompt (author): make the repository public; the app's initiative register waits
 
 Done: checked the full history for personal data, e-mail addresses, source spreadsheets and unpublished material. The only unpublished material is the technology extension seed, which the author decided to release as it stands (C-019). Changing the visibility is the author's step: repository settings cannot be written from this workspace (HTTP 403).
 
-Also added country-level summary tables for the app (C-020).
+Also added country-level summary tables for the app (C-020) and an initiative register table for the app's explorer (C-021).
 
 What failed: setting the visibility through the GitHub API was refused. The author made the repository public the same day (11:28 Santiago time); checked that the repository and its raw files are reachable without authentication.
 

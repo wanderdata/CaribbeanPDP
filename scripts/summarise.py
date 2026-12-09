@@ -226,6 +226,28 @@ def tables():
                 rows.append([basis, fu] + [c[b] for _, _, b in BANDS] + [sum(c.values())])
     T["budget_usd_bands"] = (["budget_basis", "funder"] + [b for _, _, b in BANDS] + ["total"], rows)
 
+    # initiative register (C-021): latest version of each record in scope, with labels, for the app's explorer
+    with open(ROOT / "data" / "entities" / "resolved_entities.csv", encoding="utf-8") as f:
+        ent = {e["entity_id"]: e["entity_name"] for e in csv.DictReader(f)}
+    reg = []
+    for r in sorted(R, key=lambda r: (r["country"], r["record_id"])):
+        reg.append([r["record_id"], r["record_version"], r["country"],
+                    C[r["country"]]["name"] if r["country"] in C else "Regional bodies",
+                    r["initiative_name"], r["lead_institution"], r["entity_id"], ent.get(r["entity_id"], ""),
+                    r["field_of_action"], CB["field_of_action"]["values"][r["field_of_action"]],
+                    r["instrument_type"], INSTR_GROUP[r["instrument_type"]], r["sector_target"],
+                    CB["sector_target"]["values"][r["sector_target"]], r["level"], r["main_funder"],
+                    FUNDER_GROUP[r["main_funder"]], r["funder_name"],
+                    lender(r["funder_name"]) if r["main_funder"] == "dfi_donor" else "",
+                    r["start_year"], r["status"], r["budget_amount"], r["budget_currency"], r["budget_year"],
+                    r["budget_basis"], r["evaluation"], r["source_url"], r["source_type"], r["source_accessed"],
+                    r["confidence"], r["notes"]])
+    T["register"] = (["record_id", "record_version", "iso3", "country", "initiative_name", "lead_institution",
+                      "entity_id", "entity_name", "field", "field_label", "instrument_type", "instrument_group",
+                      "sector", "sector_label", "level", "main_funder", "funder_group", "funder_name", "lender_group",
+                      "start_year", "status", "budget_amount", "budget_currency", "budget_year", "budget_basis",
+                      "evaluation", "source_url", "source_type", "source_accessed", "confidence", "notes"], reg)
+
     # totals
     c = Counter(r["main_funder"] for r in R)
     known = len(R) - c["NF"]
