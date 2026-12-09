@@ -33,6 +33,36 @@ FUNDER_GROUP = {"domestic_public": "Domestic public budget", "regional_body": "R
 FUNDER_ORDER = ["Domestic public budget", "Regional body", "Development bank or donor", "Private or not found"]
 SECTORS = list(CB["sector_target"]["values"])
 
+# Lender groups for initiatives financed by development banks and donors (C-020): the group of the first
+# funder named in funder_name (the main funder when several are listed).
+LENDER_KEYS = [
+    ("IDB Group", ["Inter-American Development Bank", "IDB", "Compete Caribbean"]),
+    ("World Bank Group", ["World Bank", "International Finance Corporation", "IFC", "IDA", "IBRD"]),
+    ("European Union", ["European Union", "European Investment Bank", "EDF"]),
+    ("Climate and environment funds", ["Green Climate Fund", "Global Environment Facility"]),
+    ("United Nations agencies", ["International Fund for Agricultural Development", "Food and Agriculture",
+                                 "United Nations"]),
+    ("France", ["Agence Française", "Proparco"]),
+    ("Taiwan", ["Taiwan"]),
+    ("Canada", ["Global Affairs Canada", "FinDev Canada"]),
+    ("United States", ["U.S. ", "United States", "USAID"]),
+    ("China", ["People's Republic of China"]),
+    ("United Kingdom", ["UK FCDO", "FCDO"]),
+    ("Other multilateral", ["CAF", "Central American Bank"]),
+    ("Other bilateral", ["Government of", "Swedish", "GIZ"]),
+]
+LENDER_ORDER = [k for k, _ in LENDER_KEYS]
+BANDS = [(0, 1e6, "Under 1 million"), (1e6, 5e6, "1 to 5 million"), (5e6, 20e6, "5 to 20 million"),
+         (20e6, float("inf"), "20 million or more")]
+
+
+def lender(name):
+    """Group of the first funder named; raises if no rule matches, so new names are classified explicitly."""
+    hits = [(name.find(k), g) for g, keys in LENDER_KEYS for k in keys if k in name]
+    if not hits:
+        raise ValueError(f"no lender group for funder_name {name!r}")
+    return min(hits)[1]
+
 
 def records():
     latest = {}
@@ -143,6 +173,58 @@ def tables():
         c = Counter(FUNDER_GROUP[r["main_funder"]] for r in R if r["sector_target"] == sct)
         rows.append([sct] + [c[x] for x in FUNDER_ORDER] + [sum(c.values())])
     T["funder_by_sector"] = (["sector"] + FUNDER_ORDER + ["total"], rows)
+
+    # country tables for the app (C-020)
+    isos = list(C) + ([] if "REG" in C else ["REG"])
+    rr = lambda iso: [r for r in R if r["country"] == iso]
+    rows = []
+    for iso in isos:
+        c = Counter(r["field_of_action"] for r in rr(iso))
+        if c:
+            rows.append([iso] + [c[f] for f in FIELDS] + [sum(c.values())])
+    T["country_field"] = (["iso3"] + FIELDS + ["total"], rows)
+    rows = []
+    for iso in isos:
+        c = Counter((INSTR_GROUP[r["instrument_type"]], FUNDER_GROUP[r["main_funder"]]) for r in rr(iso))
+        rows += [[iso, g, f, c[(g, f)]] for g in INSTR_ORDER for f in FUNDER_ORDER if c[(g, f)]]
+    T["country_instrument_funder"] = (["iso3", "instrument", "funder", "records"], rows)
+    D = [r for r in R if r["main_funder"] == "dfi_donor"]
+    rows = []
+    for iso in isos:
+        c = Counter(lender(r["funder_name"]) for r in D if r["country"] == iso)
+        rows += [[iso, g, c[g]] for g in LENDER_ORDER if c[g]]
+    T["country_lender"] = (["iso3", "lender_group", "records"], rows)
+    rows = []
+    for g in LENDER_ORDER:
+        c = Counter(INSTR_GROUP[r["instrument_type"]] for r in D if lender(r["funder_name"]) == g)
+        if c:
+            rows.append([g] + [c[x] for x in INSTR_ORDER] + [sum(c.values())])
+    T["lender_instrument"] = (["lender_group"] + INSTR_ORDER + ["total"], rows)
+    rows = []
+    for iso in isos:
+        x = rr(iso)
+        if not x:
+            continue
+        lv = Counter(r["level"] for r in x)
+        own = Counter(r["entity_id"] for r in x if not r["entity_id"].startswith("DON-"))
+        app = [r for r in x if r["budget_amount"] != "NA"]
+        rows.append([iso, len(x)] + [lv[k] for k in ("national", "subnational", "regional", "external")] +
+                    [sum(own.values()), len(own), sum(v == 1 for v in own.values()),
+                     sum(r["budget_amount"] != "NF" for r in app), len(app),
+                     sum(r["confidence"] == "A" for r in x)])
+    T["country_profile"] = (["iso3", "records", "national", "subnational", "regional", "external",
+                             "initiatives_own_bodies", "bodies", "bodies_with_one", "budget_found",
+                             "budget_applicable", "confidence_A"], rows)
+    # published budgets in US dollars, by size band (preliminary: bases differ, C-020)
+    rows = []
+    U = [r for r in R if r["budget_currency"] == "USD" and r["budget_amount"] not in ("NA", "NF")]
+    for basis in ("allocated", "executed", "multi_year_total"):
+        for fu in FUNDER_ORDER:
+            c = Counter(next(b for lo, hi, b in BANDS if lo <= float(r["budget_amount"]) < hi)
+                        for r in U if r["budget_basis"] == basis and FUNDER_GROUP[r["main_funder"]] == fu)
+            if c:
+                rows.append([basis, fu] + [c[b] for _, _, b in BANDS] + [sum(c.values())])
+    T["budget_usd_bands"] = (["budget_basis", "funder"] + [b for _, _, b in BANDS] + ["total"], rows)
 
     # totals
     c = Counter(r["main_funder"] for r in R)
